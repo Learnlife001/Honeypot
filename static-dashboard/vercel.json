@@ -1,6 +1,11 @@
 {
   "cleanUrls": true,
   "trailingSlash": false,
+  "rewrites": [
+    { "source": "/api/events", "destination": "https://35-208-243-179.sslip.io/events" },
+    { "source": "/api/stats", "destination": "https://35-208-243-179.sslip.io/stats" },
+    { "source": "/api/stream", "destination": "https://35-208-243-179.sslip.io/stream" }
+  ],
   "headers": [
     {
       "source": "/cowrie_alerts.json",
